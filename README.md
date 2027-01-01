@@ -1,6 +1,8 @@
-# LeetCode-Solutions
+# LeetCode-Solutions2K27[HAPPY NEW YEAR]
 My LeetCode DSA practice using C++
-
+Don't compete with others. Compete with the person you were yesterday.
+Started: June 2025
+2027 Daily Challenge: January 1, 2027
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Binary Search
