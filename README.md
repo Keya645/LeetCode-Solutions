@@ -15,4 +15,12 @@ Started: June 2025
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Keya645/LeetCode-Solutions/tree/master/0278-first-bad-version) |
+## Hash Table
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Keya645/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
+## String
+|  |
+| ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Keya645/LeetCode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 <!---LeetCode Topics End-->
